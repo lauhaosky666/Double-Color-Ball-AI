@@ -1,367 +1,11 @@
 {
-  "prediction_date": "2026-12-08",
-  "target_period": "26141",
-  "generated_at": "2026-12-08T05:43:25.778679+00:00",
+  "prediction_date": "2026-12-10",
+  "target_period": "26142",
+  "generated_at": "2026-12-09T02:48:35.850268+00:00",
   "generator_version": "offline-rules-1.0",
   "status": "offline",
   "failures": [],
   "models": [
-    {
-      "model_id": "gpt-4o",
-      "model_name": "GPT-4o",
-      "requested_model": "gpt-4o",
-      "response_model": "gpt-4o-2024-11-20",
-      "validation_status": "passed",
-      "predictions": [
-        {
-          "candidate_id": "1-03",
-          "group_id": 1,
-          "strategy": "增强型热号追随者",
-          "red_balls": [
-            "02",
-            "14",
-            "19",
-            "21",
-            "27",
-            "32"
-          ],
-          "blue_ball": "12",
-          "description": "02热度41、调整分41.0；区间1-3-2；蓝球12近20期4次"
-        },
-        {
-          "candidate_id": "2-06",
-          "group_id": 2,
-          "strategy": "增强型冷号逆向者",
-          "red_balls": [
-            "03",
-            "08",
-            "17",
-            "24",
-            "25",
-            "28"
-          ],
-          "blue_ball": "15",
-          "description": "03遗漏11期；奇偶3:3、大小4:2；尾数5种；蓝球15遗漏9期"
-        },
-        {
-          "candidate_id": "3-05",
-          "group_id": 3,
-          "strategy": "增强型平衡策略师",
-          "red_balls": [
-            "03",
-            "12",
-            "13",
-            "23",
-            "25",
-            "28"
-          ],
-          "blue_ball": "02",
-          "description": "奇偶4:2、大小3:3；和值104、连号1对；区间1-2-3；蓝球02近20期3次"
-        },
-        {
-          "candidate_id": "4-08",
-          "group_id": 4,
-          "strategy": "增强型周期理论家",
-          "red_balls": [
-            "01",
-            "02",
-            "08",
-            "12",
-            "15",
-            "16"
-          ],
-          "blue_ball": "14",
-          "description": "01趋势+5.0、周期分+25.0；蓝球14遗漏22期、平均空期24.4期"
-        },
-        {
-          "candidate_id": "5-07",
-          "group_id": 5,
-          "strategy": "增强型综合决策者",
-          "red_balls": [
-            "02",
-            "10",
-            "12",
-            "25",
-            "27",
-            "33"
-          ],
-          "blue_ball": "12",
-          "description": "02综合67.3；奇偶3:3、大小3:3；和值109；蓝球12综合53.6",
-          "adjustments": [
-            "红球原候选池8球不足8个合法组合，按策略得分降序扩池至11球；硬约束保持不变"
-          ]
-        }
-      ],
-      "target_period": "26141",
-      "prediction_date": "2026-12-08"
-    },
-    {
-      "model_id": "claude-sonnet-4-6",
-      "model_name": "Claude Sonnet 4.6",
-      "requested_model": "claude-sonnet-4-6",
-      "response_model": "claude-sonnet-4-6",
-      "validation_status": "passed",
-      "predictions": [
-        {
-          "candidate_id": "1-06",
-          "group_id": 1,
-          "strategy": "增强型热号追随者",
-          "red_balls": [
-            "02",
-            "16",
-            "19",
-            "21",
-            "27",
-            "32"
-          ],
-          "blue_ball": "12",
-          "description": "02热度41、调整分41.0；区间1-3-2；蓝球12近20期4次"
-        },
-        {
-          "candidate_id": "2-04",
-          "group_id": 2,
-          "strategy": "增强型冷号逆向者",
-          "red_balls": [
-            "03",
-            "08",
-            "17",
-            "20",
-            "24",
-            "25"
-          ],
-          "blue_ball": "15",
-          "description": "03遗漏11期；奇偶3:3、大小4:2；尾数6种；蓝球15遗漏9期"
-        },
-        {
-          "candidate_id": "3-03",
-          "group_id": 3,
-          "strategy": "增强型平衡策略师",
-          "red_balls": [
-            "03",
-            "12",
-            "16",
-            "25",
-            "28",
-            "33"
-          ],
-          "blue_ball": "02",
-          "description": "奇偶3:3、大小3:3；和值117、连号0对；区间1-2-3；蓝球02近20期3次"
-        },
-        {
-          "candidate_id": "4-02",
-          "group_id": 4,
-          "strategy": "增强型周期理论家",
-          "red_balls": [
-            "02",
-            "07",
-            "08",
-            "09",
-            "12",
-            "15"
-          ],
-          "blue_ball": "14",
-          "description": "02趋势+45.0、周期分+45.0；蓝球14遗漏22期、平均空期24.4期"
-        },
-        {
-          "candidate_id": "5-08",
-          "group_id": 5,
-          "strategy": "增强型综合决策者",
-          "red_balls": [
-            "02",
-            "11",
-            "12",
-            "18",
-            "25",
-            "33"
-          ],
-          "blue_ball": "12",
-          "description": "02综合67.3；奇偶3:3、大小3:3；和值101；蓝球12综合53.6",
-          "adjustments": [
-            "红球原候选池8球不足8个合法组合，按策略得分降序扩池至11球；硬约束保持不变"
-          ]
-        }
-      ],
-      "target_period": "26141",
-      "prediction_date": "2026-12-08"
-    },
-    {
-      "model_id": "gemini-3.6-flash",
-      "model_name": "Gemini 3.6 Flash",
-      "requested_model": "gemini-3.6-flash",
-      "response_model": "gemini-3.6-flash",
-      "validation_status": "passed",
-      "predictions": [
-        {
-          "candidate_id": "1-01",
-          "group_id": 1,
-          "strategy": "增强型热号追随者",
-          "red_balls": [
-            "02",
-            "14",
-            "16",
-            "21",
-            "27",
-            "32"
-          ],
-          "blue_ball": "12",
-          "description": "02热度41、调整分41.0；区间1-3-2；蓝球12近20期4次"
-        },
-        {
-          "candidate_id": "2-01",
-          "group_id": 2,
-          "strategy": "增强型冷号逆向者",
-          "red_balls": [
-            "03",
-            "08",
-            "20",
-            "24",
-            "25",
-            "31"
-          ],
-          "blue_ball": "15",
-          "description": "03遗漏11期；奇偶3:3、大小4:2；尾数6种；蓝球15遗漏9期"
-        },
-        {
-          "candidate_id": "3-04",
-          "group_id": 3,
-          "strategy": "增强型平衡策略师",
-          "red_balls": [
-            "03",
-            "12",
-            "13",
-            "19",
-            "25",
-            "28"
-          ],
-          "blue_ball": "02",
-          "description": "奇偶4:2、大小3:3；和值100、连号1对；区间1-3-2；蓝球02近20期3次"
-        },
-        {
-          "candidate_id": "4-07",
-          "group_id": 4,
-          "strategy": "增强型周期理论家",
-          "red_balls": [
-            "01",
-            "02",
-            "07",
-            "08",
-            "12",
-            "15"
-          ],
-          "blue_ball": "14",
-          "description": "01趋势+5.0、周期分+25.0；蓝球14遗漏22期、平均空期24.4期"
-        },
-        {
-          "candidate_id": "5-03",
-          "group_id": 5,
-          "strategy": "增强型综合决策者",
-          "red_balls": [
-            "02",
-            "09",
-            "10",
-            "25",
-            "27",
-            "33"
-          ],
-          "blue_ball": "12",
-          "description": "02综合67.3；奇偶4:2、大小3:3；和值106；蓝球12综合53.6",
-          "adjustments": [
-            "红球原候选池8球不足8个合法组合，按策略得分降序扩池至11球；硬约束保持不变"
-          ]
-        }
-      ],
-      "target_period": "26141",
-      "prediction_date": "2026-12-08"
-    },
-    {
-      "model_id": "deepseek-chat",
-      "model_name": "DeepSeek Chat",
-      "requested_model": "deepseek-chat",
-      "response_model": "deepseek-flash",
-      "validation_status": "passed",
-      "predictions": [
-        {
-          "candidate_id": "1-01",
-          "group_id": 1,
-          "strategy": "增强型热号追随者",
-          "red_balls": [
-            "02",
-            "14",
-            "16",
-            "21",
-            "27",
-            "32"
-          ],
-          "blue_ball": "12",
-          "description": "02热度41、调整分41.0；区间1-3-2；蓝球12近20期4次"
-        },
-        {
-          "candidate_id": "2-01",
-          "group_id": 2,
-          "strategy": "增强型冷号逆向者",
-          "red_balls": [
-            "03",
-            "08",
-            "20",
-            "24",
-            "25",
-            "31"
-          ],
-          "blue_ball": "15",
-          "description": "03遗漏11期；奇偶3:3、大小4:2；尾数6种；蓝球15遗漏9期"
-        },
-        {
-          "candidate_id": "3-01",
-          "group_id": 3,
-          "strategy": "增强型平衡策略师",
-          "red_balls": [
-            "03",
-            "12",
-            "13",
-            "25",
-            "28",
-            "33"
-          ],
-          "blue_ball": "02",
-          "description": "奇偶4:2、大小3:3；和值114、连号1对；区间1-2-3；蓝球02近20期3次"
-        },
-        {
-          "candidate_id": "4-01",
-          "group_id": 4,
-          "strategy": "增强型周期理论家",
-          "red_balls": [
-            "01",
-            "02",
-            "08",
-            "09",
-            "12",
-            "15"
-          ],
-          "blue_ball": "14",
-          "description": "01趋势+5.0、周期分+25.0；蓝球14遗漏22期、平均空期24.4期"
-        },
-        {
-          "candidate_id": "5-01",
-          "group_id": 5,
-          "strategy": "增强型综合决策者",
-          "red_balls": [
-            "02",
-            "09",
-            "12",
-            "25",
-            "27",
-            "33"
-          ],
-          "blue_ball": "12",
-          "description": "02综合67.3；奇偶4:2、大小3:3；和值108；蓝球12综合53.6",
-          "adjustments": [
-            "红球原候选池8球不足8个合法组合，按策略得分降序扩池至11球；硬约束保持不变"
-          ]
-        }
-      ],
-      "target_period": "26141",
-      "prediction_date": "2026-12-08"
-    },
     {
       "model_id": "rule-engine-offline",
       "model_name": "规则引擎（离线）",
@@ -375,14 +19,17 @@
           "strategy": "增强型热号追随者",
           "red_balls": [
             "02",
-            "14",
-            "16",
-            "21",
-            "27",
-            "32"
+            "07",
+            "10",
+            "12",
+            "18",
+            "23"
           ],
           "blue_ball": "12",
-          "description": "02热度41、调整分41.0；区间1-3-2；蓝球12近20期4次"
+          "description": "02热度41、调整分41.0；区间3-2-1；蓝球12近20期4次",
+          "adjustments": [
+            "红球原候选池8球不足8个合法组合，按策略得分降序扩池至9球；硬约束保持不变"
+          ]
         },
         {
           "candidate_id": "2-01",
@@ -390,14 +37,14 @@
           "strategy": "增强型冷号逆向者",
           "red_balls": [
             "03",
+            "04",
             "08",
-            "20",
-            "24",
             "25",
+            "26",
             "31"
           ],
           "blue_ball": "15",
-          "description": "03遗漏11期；奇偶3:3、大小4:2；尾数6种；蓝球15遗漏9期"
+          "description": "03遗漏12期；奇偶3:3、大小3:3；尾数6种；蓝球15遗漏10期"
         },
         {
           "candidate_id": "3-01",
@@ -405,51 +52,51 @@
           "strategy": "增强型平衡策略师",
           "red_balls": [
             "03",
+            "06",
             "12",
-            "13",
-            "25",
-            "28",
+            "15",
+            "31",
             "33"
           ],
-          "blue_ball": "02",
-          "description": "奇偶4:2、大小3:3；和值114、连号1对；区间1-2-3；蓝球02近20期3次"
+          "blue_ball": "11",
+          "description": "奇偶4:2、大小2:4；和值100、连号0对；区间2-2-2；蓝球11近20期3次"
         },
         {
           "candidate_id": "4-01",
           "group_id": 4,
           "strategy": "增强型周期理论家",
           "red_balls": [
-            "01",
             "02",
-            "08",
-            "09",
+            "07",
             "12",
-            "15"
+            "15",
+            "32",
+            "33"
           ],
           "blue_ball": "14",
-          "description": "01趋势+5.0、周期分+25.0；蓝球14遗漏22期、平均空期24.4期"
+          "description": "02趋势+45.0、周期分+45.0；蓝球14遗漏23期、平均空期24.4期"
         },
         {
           "candidate_id": "5-01",
           "group_id": 5,
           "strategy": "增强型综合决策者",
           "red_balls": [
-            "02",
-            "09",
+            "03",
             "12",
-            "25",
-            "27",
-            "33"
+            "15",
+            "18",
+            "21",
+            "32"
           ],
           "blue_ball": "12",
-          "description": "02综合67.3；奇偶4:2、大小3:3；和值108；蓝球12综合53.6",
+          "description": "03综合47.2；奇偶3:3、大小3:3；和值101；蓝球12综合54.6",
           "adjustments": [
-            "红球原候选池8球不足8个合法组合，按策略得分降序扩池至11球；硬约束保持不变"
+            "红球原候选池8球不足8个合法组合，按策略得分降序扩池至10球；硬约束保持不变"
           ]
         }
       ],
-      "target_period": "26141",
-      "prediction_date": "2026-12-08"
+      "target_period": "26142",
+      "prediction_date": "2026-12-10"
     },
     {
       "model_id": "frequency-consensus",
@@ -465,13 +112,13 @@
           "red_balls": [
             "02",
             "03",
-            "08",
+            "07",
             "12",
-            "25",
-            "27"
+            "15",
+            "18"
           ],
           "blue_ball": "12",
-          "description": "汇总 5 个模型共 25 组推荐；红球频次合计 73；蓝球 12 出现 10 次"
+          "description": "汇总 1 个模型共 5 组推荐；红球频次合计 16；蓝球 12 出现 2 次"
         },
         {
           "candidate_id": "F-2",
@@ -480,33 +127,33 @@
           "red_balls": [
             "02",
             "03",
-            "09",
             "12",
-            "25",
-            "33"
+            "15",
+            "31",
+            "32"
           ],
-          "blue_ball": "02",
-          "description": "汇总 5 个模型共 25 组推荐；红球频次合计 68；蓝球 02 出现 5 次"
+          "blue_ball": "11",
+          "description": "汇总 1 个模型共 5 组推荐；红球频次合计 16；蓝球 11 出现 1 次"
         },
         {
           "candidate_id": "F-3",
           "group_id": 3,
           "strategy": "频率共识 #3",
           "red_balls": [
-            "02",
-            "08",
+            "03",
+            "07",
             "12",
-            "16",
-            "25",
+            "15",
+            "31",
             "33"
           ],
           "blue_ball": "14",
-          "description": "汇总 5 个模型共 25 组推荐；红球频次合计 68；蓝球 14 出现 5 次"
+          "description": "汇总 1 个模型共 5 组推荐；红球频次合计 16；蓝球 14 出现 1 次"
         }
       ],
-      "target_period": "26141",
-      "prediction_date": "2026-12-08"
+      "target_period": "26142",
+      "prediction_date": "2026-12-10"
     }
   ],
-  "ensemble_generated_at": "2026-12-08T05:43:25.816223+00:00"
+  "ensemble_generated_at": "2026-12-09T02:48:35.889925+00:00"
 }
