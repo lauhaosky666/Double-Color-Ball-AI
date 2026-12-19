@@ -1,7 +1,7 @@
 {
   "prediction_date": "2026-12-20",
   "target_period": "26146",
-  "generated_at": "2026-12-19T06:33:05.607812+00:00",
+  "generated_at": "2026-12-19T20:23:22.550235+00:00",
   "generator_version": "offline-rules-1.0",
   "status": "offline",
   "failures": [],
@@ -815,5 +815,5 @@
       "prediction_date": "2026-12-20"
     }
   ],
-  "ensemble_generated_at": "2026-12-19T06:33:05.660119+00:00"
+  "ensemble_generated_at": "2026-12-19T20:23:22.594551+00:00"
 }
