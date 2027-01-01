@@ -1,7 +1,7 @@
 {
   "prediction_date": "2027-01-03",
   "target_period": "26152",
-  "generated_at": "2027-01-01T08:35:52.683881+00:00",
+  "generated_at": "2027-01-01T22:49:13.555340+00:00",
   "generator_version": "offline-rules-1.0",
   "status": "offline",
   "failures": [],
@@ -656,5 +656,5 @@
       "prediction_date": "2027-01-03"
     }
   ],
-  "ensemble_generated_at": "2027-01-01T08:35:52.716550+00:00"
+  "ensemble_generated_at": "2027-01-01T22:49:13.696717+00:00"
 }
